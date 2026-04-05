@@ -1,4 +1,5 @@
 body{
     background-color: blanchedalmond;
     padding: 10px;
+    display: flex;
 }
